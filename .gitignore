@@ -1,0 +1,6 @@
+# do NOT push your database and uploads
+pb_data/
+pb_public/
+.DS_Store
+.env
+*.zip
